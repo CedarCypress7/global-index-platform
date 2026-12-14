@@ -85,7 +85,7 @@ def main():
         for sym, key, *_ in ASSETS:
             try:
                 h = yf_history(sym)
-                if h and len(h["dates"]) )> 100:
+                if h and len(h["dates"]) > 100:
                     hist[key] = h
                 else:
                     status["errors"][key] = "empty"
